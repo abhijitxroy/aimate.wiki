@@ -10,9 +10,8 @@ Use the Python version listed in the [repository README](https://github.com/abhi
 git clone https://github.com/abhijitxroy/aimate.git
 cd aimate
 python -m venv .venv
-..venvScriptspython.exe -m pip install -r requirements.txt
-.
-un_aimate.ps1
+./.venv/Scripts/python.exe -m pip install -r requirements.txt
+./run_aimate.ps1
 ```
 
 Open http://127.0.0.1:8765. Follow the README’s local sign-in instructions if prompted.
