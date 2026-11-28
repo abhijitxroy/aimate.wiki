@@ -18,12 +18,14 @@ AiMate combines AI conversations, engineering investigations, and personal works
 ## Cosmetic features and appearance
 
 - Choose from Navy, Beige light, Alienware, Life, and Brown & gold, or import a custom JSON palette. Adjust the sidebar and choose Current or Wide conversation width.
-- Read formatted replies with syntax highlighting, status indicators, and grouped progress details. Expand the composer for longer drafts.
-- Use the message bookmark rail in the audited desktop build to revisit saved points in a conversation.
+- Read formatted replies with syntax highlighting, brighter connection and result status indicators, refreshed tables, and grouped progress details. Expand the composer for longer drafts.
+- Use the bottom-right controls to jump to the top or bottom of the conversation or open bookmarks for the current chat.
 - Customize the Askbar heartbeat while AiMate prepares a reply. Change its color, restore the default, or turn it off. Animation respects reduced-motion preferences.
 
 ## Configuration and settings
 
+- The wider Appearance and Settings dialogs are available in the verified local build. Appearance offers font family and size controls. Agrave Pro uses a locally installed copy when available.
+- The local owner can open **To-do → Wiki feature scheduler** to enable a daily check, choose a time, and review its reports. It uses public commit history and the Wiki, with completed local feature To-dos shown as leads. AiMate must be running for scheduled checks.
 - Configure provider routes for ChatGPT account access, Anthropic, Amazon Bedrock, OpenCode Bedrock, Gemini or Vertex, and optional local Ollama where supported. Choose a model manually or use an available routing preset. Provider choices and inference location depend on the route.
 - Save Final Review profiles with two to six reviewers, a lead, and review scope. Configure GitHub, Jira, and Jenkins endpoints and credentials, then run connection checks before relying on live evidence.
 - Manage local workspaces and sign-in settings. The documented local storage design uses SQLCipher and Windows-protected key storage. The local vault supports per-entry opt-in for AI use and encrypted backups for portability.
@@ -39,11 +41,8 @@ The comparison is based on the linked vendor documentation as of 28 November 202
 - **A resumable Jira → GitHub → Jenkins investigation with an evidence trail.** ChatGPT and Claude document connected apps and custom connectors. AiMate packages all three engineering sources into one workflow with saved checkpoints, coverage and freshness information, and confirmation before supported writes. [ChatGPT apps](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt) · [Claude custom connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
 - **Commit-pinned local evidence and personal work in the same app.** AiMate combines project-scoped local Git recall with diary and task tools, encrypted portability, and a per-entry choice about whether to make vault content available to AI. [AiMate source and documentation](https://github.com/abhijitxroy/aimate/tree/070060fb85a2b80a76b195409fc13bd76092688d)
 
-## In development or planned
+## Validation in progress
 
 | Status | Feature |
 | --- | --- |
-| Development checkout | Font family and size controls, wider configuration dialogs, bottom-right jump-to-top and jump-to-bottom controls, and quick access to bookmarks in the current chat. |
-| Development checkout | Brighter connection status indicators and a refreshed table design in AI replies. |
-| Development checkout | Larger pull-request reviews split into bounded batches. Live provider validation is pending. |
-| Planned | An AiMate-native daily check for new features and enhancements that belong in the Wiki. |
+| Installed locally | Larger pull-request reviews split into bounded batches. Automated checks passed and live provider validation is pending. |
