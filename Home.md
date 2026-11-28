@@ -5,6 +5,7 @@ AiMate is a local-first AI workspace for investigating code, issues, and builds.
 | Guide | What you’ll find |
 | --- | --- |
 | [Getting started](Getting-started) | Run AiMate and ask your first question |
+| [Feature catalog](Feature-catalog) | Browse features, appearance, settings, and availability |
 | [Connections](Connections) | Set up an AI provider, GitHub, Jira, and Jenkins |
 | [Workflows and troubleshooting](Workflows-and-troubleshooting) | Review a PR, investigate a build, and diagnose connection issues |
 
