@@ -5,6 +5,7 @@ AiMate combines AI conversations, engineering investigations, and personal works
 | Feature | What you can do |
 | --- | --- |
 | AI chat and workspaces | Stream replies, inspect tool activity and source citations, stop generation, continue earlier conversations, and organize chats into projects, favorites, and archives. Export chats or start a temporary chat with separate history behavior. |
+| Command output follow-ups | Paste terminal output to get an evidence-based conclusion, an optional result card, and copyable next commands or verification steps when needed. |
 | Drafting and attachments | Use reusable prompts and templates, expand the composer, attach supported files, and analyze the text AiMate can extract within its limits. |
 | GitHub, Jira, and Jenkins | Read repositories, pull requests, issues, and workflow runs in GitHub. Inspect issues, comments, and changelogs or search with JQL in Jira. Review Jenkins jobs, build results, and console logs. Available operations depend on connection scope. |
 | Resumable investigations | Follow a ticket through its pull requests and builds. Save checkpoints with evidence coverage, timestamps, and fingerprints so you can revisit the investigation and identify changes or gaps. |
@@ -18,7 +19,7 @@ AiMate combines AI conversations, engineering investigations, and personal works
 ## Cosmetic features and appearance
 
 - Choose from Navy, Beige light, Alienware, Life, and Brown & gold, or import a custom JSON palette. Adjust the sidebar and choose Current or Wide conversation width.
-- Read formatted replies with syntax highlighting, brighter connection and result status indicators, refreshed tables, and grouped progress details. Expand the composer for longer drafts.
+- Read formatted replies with syntax highlighting, brighter connection and result status indicators, refreshed tables, and grouped progress details. Confidence, Accuracy, and Completion each have their own colored pill when an assessment is available. Expand the composer for longer drafts.
 - Use the bottom-right controls to jump to the top or bottom of the conversation or open bookmarks for the current chat.
 - Customize the Askbar heartbeat while AiMate prepares a reply. Change its color, restore the default, or turn it off. Animation respects reduced-motion preferences.
 
